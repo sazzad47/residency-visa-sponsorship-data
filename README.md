@@ -9,17 +9,17 @@ What the websites of every open US residency and fellowship program say about **
 numbers are shown with charts, findings and an FAQ.
 
 <!-- summary:start -->
-**As of December 4, 2026:**
+**As of December 5, 2026:**
 
 | | Programs |
 | --- | ---: |
-| Websites read | 15,592 |
-| State a visa or IMG policy | 4,432 |
-| Accept J-1 physicians | 2,178 |
-| Sponsor H-1B | 577 |
-| Say they do not sponsor H-1B | 1,649 (74% of those that address H-1B) |
-| Offer both | 492 |
-| Consider IMGs without naming a visa | 1,322 |
+| Websites read | 15,595 |
+| State a visa or IMG policy | 4,440 |
+| Accept J-1 physicians | 2,182 |
+| Sponsor H-1B | 578 |
+| Say they do not sponsor H-1B | 1,652 (74% of those that address H-1B) |
+| Offer both | 493 |
+| Consider IMGs without naming a visa | 1,323 |
 
 191 specialty rows and 51 state rows in [`data/latest.csv`](data/latest.csv).
 <!-- summary:end -->
