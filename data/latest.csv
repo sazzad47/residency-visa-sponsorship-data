@@ -1,244 +1,244 @@
 level,track,specialty,state,programs_read,state_visa_or_img_policy,j1_yes,j1_no,h1b_yes,h1b_no,j1_and_h1b,img_without_visa_named,img_friendly,as_of
-national,,,,15585,4438,2180,503,577,1652,492,1322,3815,2026-12-09
-specialty,residency,Family Medicine,,647,270,101,84,15,139,14,70,205,2026-12-09
-specialty,residency,Internal Medicine,,522,240,144,29,33,103,26,49,215,2026-12-09
-specialty,fellowship,Cardiovascular Disease,,352,130,77,13,24,64,19,23,116,2026-12-09
-specialty,residency,Psychiatry,,261,121,60,21,16,53,14,33,107,2026-12-09
-specialty,residency,General Surgery,,305,113,54,14,11,49,10,33,96,2026-12-09
-specialty,fellowship,Gastroenterology,,322,109,54,22,15,53,15,16,80,2026-12-09
-specialty,residency,Obstetrics and Gynecology,,258,95,62,10,11,41,11,19,89,2026-12-09
-specialty,fellowship,Pathology,,327,93,38,9,8,25,8,41,80,2026-12-09
-specialty,residency,Emergency Medicine,,249,90,47,12,9,36,9,23,74,2026-12-09
-specialty,residency,Neurology,,167,86,56,3,11,42,9,12,76,2026-12-09
-specialty,residency,Pediatrics,,181,83,61,3,11,33,10,16,81,2026-12-09
-specialty,fellowship,Pulmonary Disease and Critical Care Medicine,,207,78,40,9,12,35,12,17,62,2026-12-09
-specialty,fellowship,Neurology,,351,77,40,12,11,26,9,22,65,2026-12-09
-specialty,fellowship,Diagnostic Radiology,,240,73,19,12,8,17,4,32,63,2026-12-09
-specialty,fellowship,Hematology and Medical Oncology,,179,68,39,9,16,32,13,10,54,2026-12-09
-specialty,fellowship,Infectious Disease,,163,67,39,3,13,30,12,15,57,2026-12-09
-specialty,fellowship,"Endocrinology, Diabetes, and Metabolism",,148,65,35,4,15,25,12,14,57,2026-12-09
-specialty,fellowship,Interventional Cardiology,,173,64,34,4,9,30,8,15,57,2026-12-09
-specialty,residency,Anesthesiology,,166,62,30,8,6,26,6,18,53,2026-12-09
-specialty,fellowship,General Surgery,,315,61,23,12,12,14,9,23,50,2026-12-09
-specialty,fellowship,Nephrology,,147,61,43,1,22,21,22,11,55,2026-12-09
-specialty,residency,Pathology,,115,61,32,0,3,22,3,24,57,2026-12-09
-specialty,residency,Transitional Year,,155,60,25,14,6,30,6,15,46,2026-12-09
-specialty,residency,Diagnostic Radiology,,169,56,31,4,10,15,8,18,54,2026-12-09
-specialty,fellowship,Geriatric Medicine,,129,51,29,2,10,18,9,14,44,2026-12-09
-specialty,fellowship,Sports Medicine,,197,49,15,16,4,21,4,15,31,2026-12-09
-specialty,fellowship,Hospice and Palliative Medicine,,175,48,24,4,9,18,8,12,39,2026-12-09
-specialty,fellowship,Critical Care Medicine,,158,41,25,5,9,11,8,9,37,2026-12-09
-specialty,fellowship,Neonatal-Perinatal Medicine,,103,41,26,0,6,11,6,11,38,2026-12-09
-specialty,fellowship,Rheumatology,,125,40,22,1,5,14,2,9,34,2026-12-09
-specialty,residency,Physical Medicine and Rehabilitation,,97,40,16,2,4,13,4,18,38,2026-12-09
-specialty,fellowship,Child and Adolescent Psychiatry,,125,38,22,0,7,13,6,10,37,2026-12-09
-specialty,residency,Orthopaedic Surgery,,180,36,18,3,3,15,3,13,34,2026-12-09
-specialty,fellowship,Pediatric Hematology/Oncology,,105,35,17,2,1,15,1,13,30,2026-12-09
-specialty,residency,Child Neurology,,75,35,21,1,4,12,4,8,30,2026-12-09
-specialty,fellowship,Ophthalmology,,223,34,14,5,5,8,0,13,32,2026-12-09
-specialty,fellowship,Anesthesiology,,181,34,10,1,7,8,5,19,32,2026-12-09
-specialty,fellowship,Neurological Surgery,,152,34,11,9,9,16,8,9,27,2026-12-09
-specialty,residency,Dermatology,,114,34,19,1,4,10,4,14,33,2026-12-09
-specialty,fellowship,Pediatrics,,164,33,14,1,4,6,2,13,31,2026-12-09
-specialty,fellowship,Neuroradiology,,114,33,15,2,1,10,1,13,29,2026-12-09
-specialty,fellowship,Vascular Neurology,,102,32,20,0,3,10,3,12,32,2026-12-09
-specialty,fellowship,Maternal-Fetal Medicine,,105,30,16,5,5,8,5,8,26,2026-12-09
-specialty,fellowship,Clinical Cardiac Electrophysiology,,97,30,21,1,5,15,5,4,28,2026-12-09
-specialty,residency,Urology,,136,29,8,4,2,9,2,14,26,2026-12-09
-specialty,residency,Neurological Surgery,,105,29,13,0,4,13,2,9,27,2026-12-09
-specialty,residency,Internal Medicine/Pediatrics,,62,28,23,1,7,15,6,4,28,2026-12-09
-specialty,fellowship,Neurocritical Care,,92,27,15,0,2,9,2,11,26,2026-12-09
-specialty,fellowship,Pediatric Cardiology,,74,27,13,2,2,9,1,6,24,2026-12-09
-specialty,fellowship,Pediatric Endocrinology,,73,27,17,0,6,4,6,9,26,2026-12-09
-specialty,fellowship,Clinical Neurophysiology,,97,26,18,0,2,7,1,6,25,2026-12-09
-specialty,fellowship,Epilepsy,,97,26,16,0,3,8,2,9,26,2026-12-09
-specialty,fellowship,Vascular Surgery,,116,25,10,1,3,7,3,13,23,2026-12-09
-specialty,residency,Interventional Radiology,,108,25,12,1,2,6,1,11,24,2026-12-09
-specialty,fellowship,Pediatric Emergency Medicine,,87,25,9,3,2,6,1,11,22,2026-12-09
-specialty,fellowship,Complex General Surgical Oncology,,86,25,8,3,3,7,2,13,22,2026-12-09
-specialty,fellowship,Hematopathology,,84,25,10,0,3,8,3,12,22,2026-12-09
-specialty,fellowship,Cytopathology,,87,24,16,0,3,7,3,7,23,2026-12-09
-specialty,fellowship,Sleep Medicine,,82,24,18,0,4,10,4,3,21,2026-12-09
-specialty,fellowship,Pain Medicine,,113,23,9,0,4,5,2,11,22,2026-12-09
-specialty,fellowship,Internal Medicine,,87,23,4,11,1,5,0,7,12,2026-12-09
-specialty,residency,Ophthalmology,,86,23,9,1,1,10,1,10,21,2026-12-09
-specialty,fellowship,Advanced Heart Failure and Transplant Cardiology,,64,23,14,1,3,12,3,6,21,2026-12-09
-specialty,fellowship,Family Medicine,,102,22,1,15,0,10,0,5,6,2026-12-09
-specialty,fellowship,Surgical Critical Care,,147,21,12,2,2,9,2,3,17,2026-12-09
-specialty,fellowship,Thoracic Surgery,,89,21,5,3,5,7,1,9,19,2026-12-09
-specialty,fellowship,Abdominal Radiology,,84,21,5,5,1,4,1,8,13,2026-12-09
-specialty,fellowship,Pediatric Critical Care Medicine,,81,21,13,1,4,6,3,5,19,2026-12-09
-specialty,fellowship,Pediatric Infectious Diseases,,60,21,8,0,5,4,4,10,19,2026-12-09
-specialty,fellowship,Emergency Medicine,,352,20,1,12,0,12,0,6,7,2026-12-09
-specialty,fellowship,Musculoskeletal Radiology,,79,20,4,6,1,5,1,8,14,2026-12-09
-specialty,fellowship,Addiction Medicine,,87,19,7,2,0,9,0,7,14,2026-12-09
-specialty,fellowship,Allergy and Immunology,,79,18,12,1,4,4,4,3,15,2026-12-09
-specialty,residency,Vascular Surgery,,59,18,9,0,3,7,3,7,17,2026-12-09
-specialty,fellowship,Forensic Psychiatry,,49,17,5,1,1,5,1,10,15,2026-12-09
-specialty,residency,Otolaryngology,,109,16,7,0,0,6,0,9,16,2026-12-09
-specialty,fellowship,Pediatric Gastroenterology,,76,16,9,2,1,9,1,2,11,2026-12-09
-specialty,fellowship,Consultation-Liaison Psychiatry,,55,16,10,1,4,5,4,4,14,2026-12-09
-specialty,fellowship,Pediatric Radiology,,49,16,7,1,3,3,3,7,14,2026-12-09
-specialty,residency,Thoracic Surgery,,45,16,4,0,1,3,1,11,16,2026-12-09
-specialty,fellowship,Transplant Nephrology,,42,16,7,3,1,5,1,4,11,2026-12-09
-specialty,residency,Plastic Surgery,,96,15,4,2,1,6,1,7,12,2026-12-09
-specialty,fellowship,Pediatric Nephrology,,45,15,6,0,3,1,3,8,14,2026-12-09
-specialty,fellowship,Pediatric Hospital Medicine,,70,14,8,0,1,7,1,3,11,2026-12-09
-specialty,residency,Radiation Oncology,,70,14,7,0,3,4,3,6,13,2026-12-09
-specialty,fellowship,Gynecologic Oncology,,68,14,7,0,2,3,2,6,14,2026-12-09
-specialty,fellowship,Otolaryngology,,107,13,2,4,0,3,0,5,10,2026-12-09
-specialty,fellowship,Addiction Psychiatry,,41,13,6,1,2,1,2,6,12,2026-12-09
-specialty,fellowship,Geriatric Psychiatry,,49,12,3,1,1,2,1,7,10,2026-12-09
-specialty,fellowship,Transplant Hepatology,,49,12,7,4,3,4,3,1,9,2026-12-09
-specialty,fellowship,Urology,,131,11,5,1,4,1,2,3,10,2026-12-09
-specialty,fellowship,Psychiatry,,58,11,0,2,1,4,0,5,6,2026-12-09
-specialty,fellowship,Clinical Informatics,,52,11,2,1,3,3,1,3,7,2026-12-09
-specialty,fellowship,Pediatric Pulmonology,,41,11,5,0,1,6,1,3,8,2026-12-09
-specialty,fellowship,Developmental-Behavioral Pediatrics,,35,11,8,0,1,4,1,3,11,2026-12-09
-specialty,residency,Nuclear Medicine,,19,11,3,1,2,3,1,6,10,2026-12-09
-specialty,fellowship,Plastic Surgery,,119,10,4,1,0,1,0,4,8,2026-12-09
-specialty,fellowship,Hand Surgery,,77,10,5,1,0,4,0,3,8,2026-12-09
-specialty,fellowship,Micrographic Surgery and Dermatologic Oncology,,59,10,5,0,1,4,1,4,9,2026-12-09
-specialty,fellowship,Dermatopathology,,55,10,5,0,0,4,0,5,10,2026-12-09
-specialty,fellowship,Neuromuscular Medicine,,50,10,5,0,0,4,0,5,10,2026-12-09
-specialty,fellowship,Reproductive Endocrinology and Infertility,,50,10,5,1,2,2,2,3,8,2026-12-09
-specialty,fellowship,Interventional Pulmonology,,38,10,5,2,1,5,1,2,7,2026-12-09
-specialty,fellowship,Pediatric Dermatology,,35,10,6,0,2,2,2,4,10,2026-12-09
-specialty,fellowship,Child Abuse Pediatrics,,25,10,5,0,0,1,0,5,10,2026-12-09
-specialty,fellowship,Pediatric Anesthesiology,,62,9,6,1,2,3,1,2,9,2026-12-09
-specialty,fellowship,Adult Reconstructive Orthopaedics,,56,9,6,0,3,1,3,2,8,2026-12-09
-specialty,fellowship,Neuroendovascular Intervention,,55,9,2,2,2,4,1,3,8,2026-12-09
-specialty,fellowship,Emergency Medical Services,,77,8,2,2,1,3,1,2,4,2026-12-09
-specialty,fellowship,Obstetrics and Gynecology,,77,8,4,2,1,1,1,2,6,2026-12-09
-specialty,fellowship,Orthopaedic Surgery of the Spine,,66,8,3,0,2,1,2,4,7,2026-12-09
-specialty,fellowship,Urogynecology and Reconstructive Pelvic Surgery,,63,8,4,1,3,1,3,2,7,2026-12-09
-specialty,fellowship,Blood Banking/Transfusion Medicine,,54,8,1,0,0,2,0,6,7,2026-12-09
-specialty,fellowship,Colon and Rectal Surgery,,51,8,3,0,2,2,2,3,6,2026-12-09
-specialty,fellowship,Pediatric Orthopaedics,,45,8,4,0,0,2,0,4,8,2026-12-09
-specialty,fellowship,Neuropathology,,40,8,4,0,0,3,0,3,7,2026-12-09
-specialty,fellowship,Pediatric Rheumatology,,38,8,4,0,2,2,2,4,8,2026-12-09
-specialty,fellowship,Adolescent Medicine,,31,8,5,0,1,3,1,2,7,2026-12-09
-specialty,fellowship,Orthopaedic Sports Medicine,,41,7,4,0,0,4,0,2,6,2026-12-09
-specialty,fellowship,Molecular Genetic Pathology,,40,7,3,0,0,2,0,4,7,2026-12-09
-specialty,residency,Medical Genetics and Genomics,,39,7,3,0,0,1,0,4,7,2026-12-09
-specialty,fellowship,Physical Medicine and Rehabilitation,,37,7,2,0,1,1,1,4,7,2026-12-09
-specialty,fellowship,Dermatology,,34,7,2,3,0,2,0,2,4,2026-12-09
-specialty,fellowship,Medical Genetics and Genomics,,33,7,0,0,0,2,0,5,5,2026-12-09
-specialty,fellowship,Regional Anesthesiology and Acute Pain Medicine,,33,7,4,0,1,1,1,2,6,2026-12-09
-specialty,fellowship,Medical Toxicology,,30,7,3,0,1,2,1,3,6,2026-12-09
-specialty,fellowship,Radiation Oncology,,27,7,3,1,0,1,0,3,6,2026-12-09
-specialty,fellowship,Nuclear Medicine,,21,7,3,1,1,3,0,1,6,2026-12-09
-specialty,fellowship,Pediatric Surgery,,63,6,5,0,2,2,2,1,6,2026-12-09
-specialty,fellowship,Pediatric Pathology,,28,6,1,0,0,1,0,4,5,2026-12-09
-specialty,fellowship,Adult Congenital Heart Disease,,26,6,3,0,1,1,1,3,6,2026-12-09
-specialty,fellowship,Interventional Radiology,,24,6,2,1,0,3,0,2,5,2026-12-09
-specialty,fellowship,Medical Microbiology,,23,6,1,1,1,2,0,3,5,2026-12-09
-specialty,fellowship,Nuclear Radiology,,17,6,3,0,0,1,0,3,6,2026-12-09
-specialty,fellowship,Medical Oncology,,13,6,4,0,1,3,1,1,6,2026-12-09
-specialty,fellowship,Orthopaedic Surgery,,45,5,2,1,0,2,0,2,4,2026-12-09
-specialty,fellowship,Adult Cardiothoracic Anesthesiology,,42,5,4,0,0,3,0,1,5,2026-12-09
-specialty,fellowship,Obstetric Anesthesiology,,35,5,0,0,0,0,0,5,5,2026-12-09
-specialty,fellowship,Orthopaedic Trauma,,35,5,3,0,1,2,1,2,5,2026-12-09
-specialty,fellowship,Complex Family Planning,,33,5,3,1,2,2,2,0,3,2026-12-09
-specialty,fellowship,Child Neurology,,24,5,1,1,0,0,0,3,4,2026-12-09
-specialty,fellowship,Pediatric Rehabilitation Medicine,,22,5,2,0,0,1,0,2,4,2026-12-09
-specialty,fellowship,Medical Biochemical Genetics,,21,4,0,1,1,0,0,3,4,2026-12-09
-specialty,fellowship,Musculoskeletal Oncology,,15,4,2,0,0,1,0,2,4,2026-12-09
-specialty,residency,Internal Medicine/Psychiatry,,9,4,4,0,0,2,0,0,4,2026-12-09
-specialty,fellowship,Forensic Pathology,,29,3,2,0,1,2,1,0,2,2026-12-09
-specialty,fellowship,Foot and Ankle Orthopaedics,,28,3,1,0,0,1,0,2,3,2026-12-09
-specialty,residency,Child and Adolescent Psychiatry,,12,3,2,0,0,2,0,0,2,2026-12-09
-specialty,residency,Colon and Rectal Surgery,,7,3,0,0,0,0,0,3,3,2026-12-09
-specialty,residency,Public Health and General Preventive Medicine,,26,2,1,1,0,2,0,0,2,2026-12-09
-specialty,fellowship,Brain Injury Medicine,,20,2,1,0,1,0,1,1,2,2026-12-09
-specialty,fellowship,Ophthalmic Plastic and Reconstructive Surgery,,20,2,2,0,0,0,0,0,2,2026-12-09
-specialty,fellowship,Congenital Cardiac Surgery,,15,2,1,0,0,0,0,1,2,2026-12-09
-specialty,fellowship,Pediatric Transplant Hepatology,,14,2,1,0,0,1,0,0,1,2026-12-09
-specialty,fellowship,Selective Pathology,,9,2,1,0,0,1,0,1,2,2026-12-09
-specialty,fellowship,Undersea and Hyperbaric Medicine,,8,2,0,1,0,1,0,1,1,2026-12-09
-specialty,residency,Emergency Medicine/Internal Medicine,,4,2,1,1,0,2,0,0,1,2026-12-09
-specialty,residency,Family Medicine/Psychiatry,,4,2,1,1,0,2,0,0,1,2026-12-09
-specialty,fellowship,Pediatric Otolaryngology,,31,1,1,0,0,0,0,0,1,2026-12-09
-specialty,fellowship,Neurotology,,30,1,0,1,0,1,0,0,0,2026-12-09
-specialty,fellowship,Pediatric Urology,,28,1,1,0,1,0,1,0,1,2026-12-09
-specialty,fellowship,Spinal Cord Injury Medicine,,19,1,1,0,0,0,0,0,1,2026-12-09
-specialty,residency,Occupational and Environmental Medicine,,14,1,0,0,0,0,0,1,1,2026-12-09
-specialty,fellowship,Pediatric Cardiac Anesthesiology,,9,1,0,0,1,0,0,0,1,2026-12-09
-specialty,residency,Neurodevelopmental Disabilities,,6,1,1,0,0,1,0,0,1,2026-12-09
-specialty,fellowship,Vascular and Interventional Radiology,,3,1,1,0,1,0,1,0,1,2026-12-09
-specialty,residency,Vascular and Interventional Radiology,,2,1,0,0,0,0,0,1,1,2026-12-09
-specialty,residency,Critical Care Medicine,,1,1,0,0,0,1,0,0,1,2026-12-09
-specialty,fellowship,Family Medicine/Internal Medicine,,1,1,0,1,0,0,0,0,0,2026-12-09
-specialty,fellowship,Internal Medicine/Psychiatry,,1,1,1,0,1,0,1,0,1,2026-12-09
-specialty,residency,Pediatric Rehabilitation Medicine,,1,1,0,0,0,0,0,1,1,2026-12-09
-specialty,residency,Surgical Critical Care,,1,1,0,0,0,0,0,1,1,2026-12-09
-specialty,residency,Osteopathic Neuromusculoskeletal Medicine,,14,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,Pulmonary Disease,,14,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Aerospace Medicine,,3,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,Chemical Pathology,,3,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,"Health Care Administration, Leadership, and Management",,3,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,Neurodevelopmental Disabilities,,3,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,Public Health and General Preventive Medicine,,3,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Emergency Medicine/Family Medicine,,2,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,Internal Medicine/Pediatrics,,2,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,Osteopathic Neuromusculoskeletal Medicine,,2,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Anesthesiology/Pediatrics,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Dermatology/Internal Medicine,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Emergency Medicine/Pediatrics,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Geriatric Medicine,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Hematology and Medical Oncology,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Neurology/Psychiatry,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,fellowship,Occupational and Environmental Medicine,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Pediatric Anesthesiology,,1,0,0,0,0,0,0,0,0,2026-12-09
-specialty,residency,Pediatric Surgery,,1,0,0,0,0,0,0,0,0,2026-12-09
-state,,,NY,1668,599,379,23,217,194,208,131,536,2026-12-09
-state,,,CA,1490,396,147,81,24,153,19,126,317,2026-12-09
-state,,,TX,1113,354,189,20,2,199,1,86,300,2026-12-09
-state,,,FL,912,240,96,37,31,81,21,82,208,2026-12-09
-state,,,OH,840,237,89,25,34,66,26,106,215,2026-12-09
-state,,,IL,659,219,109,26,25,90,24,61,183,2026-12-09
-state,,,PA,939,201,101,17,40,50,33,65,179,2026-12-09
-state,,,MA,664,160,88,19,40,6,36,52,145,2026-12-09
-state,,,MI,650,154,83,23,12,74,9,41,135,2026-12-09
-state,,,MO,397,135,90,12,16,31,13,25,120,2026-12-09
-state,,,NC,410,108,39,23,2,53,1,34,84,2026-12-09
-state,,,NJ,321,102,66,10,5,41,5,20,92,2026-12-09
-state,,,AZ,308,97,39,19,4,45,3,29,71,2026-12-09
-state,,,VA,333,94,70,2,2,29,2,20,90,2026-12-09
-state,,,MN,316,87,27,9,10,37,7,26,60,2026-12-09
-state,,,TN,278,87,44,6,6,48,4,26,79,2026-12-09
-state,,,CT,268,78,45,6,6,44,6,17,64,2026-12-09
-state,,,MD,397,77,40,9,6,28,3,22,66,2026-12-09
-state,,,WA,254,76,19,31,14,31,3,15,55,2026-12-09
-state,,,GA,325,73,39,5,12,21,12,24,65,2026-12-09
-state,,,WI,270,66,17,18,5,17,2,24,48,2026-12-09
-state,,,AL,217,55,44,7,7,33,7,3,47,2026-12-09
-state,,,OR,148,53,3,5,4,14,1,34,44,2026-12-09
-state,,,WV,118,52,35,0,0,42,0,7,47,2026-12-09
-state,,,LA,171,49,33,2,0,20,0,10,46,2026-12-09
-state,,,KY,152,49,14,3,1,21,0,23,46,2026-12-09
-state,,,UT,151,48,8,10,0,11,0,30,42,2026-12-09
-state,,,AR,87,42,24,12,8,22,8,6,32,2026-12-09
-state,,,CO,183,40,7,6,4,7,3,23,31,2026-12-09
-state,,,NE,112,38,20,2,11,11,11,11,34,2026-12-09
-state,,,KS,106,36,26,1,6,9,6,7,35,2026-12-09
-state,,,VT,44,36,1,0,1,4,0,31,35,2026-12-09
-state,,,DC,174,34,29,0,2,22,1,3,33,2026-12-09
-state,,,IN,165,32,18,4,0,23,0,8,26,2026-12-09
-state,,,SC,146,31,14,6,3,11,3,11,25,2026-12-09
-state,,,MS,75,31,19,0,0,13,0,11,30,2026-12-09
-state,,,NH,66,28,6,0,2,0,2,22,28,2026-12-09
-state,,,OK,79,25,14,2,2,7,2,9,24,2026-12-09
-state,,,NM,71,18,5,0,0,7,0,9,16,2026-12-09
-state,,,NV,46,16,2,7,0,7,0,7,9,2026-12-09
-state,,,DE,62,14,5,0,0,4,0,9,14,2026-12-09
-state,,,RI,90,11,6,3,3,4,2,1,8,2026-12-09
-state,,,ID,22,11,1,9,0,8,0,1,5,2026-12-09
-state,,,SD,18,11,6,1,6,1,6,4,10,2026-12-09
-state,,,IA,163,10,5,1,1,3,1,4,9,2026-12-09
-state,,,HI,36,10,7,0,0,6,0,3,10,2026-12-09
-state,,,ND,20,10,7,0,3,1,1,1,10,2026-12-09
-state,,,ME,45,5,3,0,0,1,0,2,5,2026-12-09
-state,,,WY,3,2,2,0,0,1,0,0,2,2026-12-09
-state,,,AK,1,1,0,1,0,1,0,0,0,2026-12-09
-state,,,PR,2,0,0,0,0,0,0,0,0,2026-12-09
+national,,,,15574,4425,2170,504,577,1643,492,1319,3802,2026-12-11
+specialty,residency,Family Medicine,,646,269,100,84,15,138,14,70,204,2026-12-11
+specialty,residency,Internal Medicine,,521,239,144,29,33,103,26,48,214,2026-12-11
+specialty,fellowship,Cardiovascular Disease,,351,129,76,13,24,63,19,23,115,2026-12-11
+specialty,residency,Psychiatry,,260,121,60,21,16,53,14,33,107,2026-12-11
+specialty,residency,General Surgery,,305,112,53,14,11,48,10,33,95,2026-12-11
+specialty,fellowship,Gastroenterology,,321,109,54,22,15,53,15,16,80,2026-12-11
+specialty,residency,Obstetrics and Gynecology,,258,94,61,10,11,40,11,19,88,2026-12-11
+specialty,fellowship,Pathology,,327,93,38,9,8,25,8,41,80,2026-12-11
+specialty,residency,Emergency Medicine,,249,89,47,12,9,36,9,23,74,2026-12-11
+specialty,residency,Neurology,,167,85,55,3,11,41,9,12,75,2026-12-11
+specialty,residency,Pediatrics,,181,83,61,3,11,33,10,16,81,2026-12-11
+specialty,fellowship,Neurology,,351,77,40,12,11,26,9,22,65,2026-12-11
+specialty,fellowship,Pulmonary Disease and Critical Care Medicine,,206,76,38,9,12,33,12,17,60,2026-12-11
+specialty,fellowship,Diagnostic Radiology,,241,74,19,12,8,17,4,33,64,2026-12-11
+specialty,fellowship,Hematology and Medical Oncology,,179,68,39,9,16,32,13,10,54,2026-12-11
+specialty,fellowship,Infectious Disease,,163,67,39,3,13,30,12,15,57,2026-12-11
+specialty,fellowship,"Endocrinology, Diabetes, and Metabolism",,148,64,34,4,15,25,12,14,56,2026-12-11
+specialty,fellowship,Interventional Cardiology,,173,63,33,4,9,29,8,15,56,2026-12-11
+specialty,residency,Anesthesiology,,166,62,30,8,6,26,6,18,53,2026-12-11
+specialty,fellowship,General Surgery,,316,61,23,12,12,14,9,23,50,2026-12-11
+specialty,fellowship,Nephrology,,148,61,43,1,22,21,22,11,55,2026-12-11
+specialty,residency,Pathology,,115,61,32,0,3,22,3,24,57,2026-12-11
+specialty,residency,Transitional Year,,154,60,25,14,6,30,6,15,46,2026-12-11
+specialty,residency,Diagnostic Radiology,,169,56,31,4,10,15,8,18,54,2026-12-11
+specialty,fellowship,Geriatric Medicine,,128,51,30,2,10,19,9,13,44,2026-12-11
+specialty,fellowship,Sports Medicine,,197,49,15,16,4,21,4,15,31,2026-12-11
+specialty,fellowship,Hospice and Palliative Medicine,,175,48,24,4,9,18,8,12,39,2026-12-11
+specialty,fellowship,Critical Care Medicine,,158,41,25,5,9,11,8,9,37,2026-12-11
+specialty,fellowship,Neonatal-Perinatal Medicine,,103,41,26,0,6,11,6,11,38,2026-12-11
+specialty,fellowship,Rheumatology,,125,40,22,1,5,14,2,9,34,2026-12-11
+specialty,residency,Physical Medicine and Rehabilitation,,97,40,16,2,4,13,4,18,38,2026-12-11
+specialty,fellowship,Child and Adolescent Psychiatry,,124,37,21,0,7,12,6,10,36,2026-12-11
+specialty,residency,Orthopaedic Surgery,,180,36,18,3,3,15,3,13,34,2026-12-11
+specialty,fellowship,Pediatric Hematology/Oncology,,105,35,17,2,1,15,1,13,30,2026-12-11
+specialty,residency,Child Neurology,,75,35,21,1,4,12,4,8,30,2026-12-11
+specialty,fellowship,Ophthalmology,,223,34,14,5,5,8,0,13,32,2026-12-11
+specialty,fellowship,Anesthesiology,,181,34,10,1,7,8,5,19,32,2026-12-11
+specialty,fellowship,Neurological Surgery,,152,34,11,9,9,16,8,9,27,2026-12-11
+specialty,fellowship,Pediatrics,,164,33,14,1,4,6,2,13,31,2026-12-11
+specialty,fellowship,Neuroradiology,,114,33,15,2,1,10,1,13,29,2026-12-11
+specialty,residency,Dermatology,,113,33,19,1,4,10,4,13,32,2026-12-11
+specialty,fellowship,Vascular Neurology,,102,32,21,0,3,11,3,11,32,2026-12-11
+specialty,residency,Urology,,136,29,8,4,2,9,2,14,26,2026-12-11
+specialty,residency,Neurological Surgery,,106,29,13,0,4,13,2,9,27,2026-12-11
+specialty,fellowship,Maternal-Fetal Medicine,,104,29,15,5,5,7,5,8,25,2026-12-11
+specialty,fellowship,Clinical Cardiac Electrophysiology,,96,29,20,1,5,14,5,4,27,2026-12-11
+specialty,residency,Internal Medicine/Pediatrics,,62,28,23,1,7,15,6,4,28,2026-12-11
+specialty,fellowship,Neurocritical Care,,92,27,15,0,2,9,2,11,26,2026-12-11
+specialty,fellowship,Pediatric Cardiology,,76,27,13,2,2,9,1,6,24,2026-12-11
+specialty,fellowship,Pediatric Endocrinology,,73,27,17,0,6,4,6,9,26,2026-12-11
+specialty,fellowship,Clinical Neurophysiology,,97,26,18,0,2,7,1,6,25,2026-12-11
+specialty,fellowship,Epilepsy,,97,26,16,0,3,8,2,9,26,2026-12-11
+specialty,fellowship,Vascular Surgery,,116,25,10,1,3,7,3,13,23,2026-12-11
+specialty,residency,Interventional Radiology,,109,25,12,1,2,6,1,11,24,2026-12-11
+specialty,fellowship,Pediatric Emergency Medicine,,87,25,9,3,2,6,1,11,22,2026-12-11
+specialty,fellowship,Complex General Surgical Oncology,,86,25,8,3,3,7,2,13,22,2026-12-11
+specialty,fellowship,Hematopathology,,85,25,10,0,3,8,3,12,22,2026-12-11
+specialty,fellowship,Cytopathology,,87,24,16,0,3,7,3,7,23,2026-12-11
+specialty,fellowship,Sleep Medicine,,82,24,18,0,4,10,4,3,21,2026-12-11
+specialty,fellowship,Internal Medicine,,87,23,4,11,1,5,0,7,12,2026-12-11
+specialty,residency,Ophthalmology,,86,23,9,1,1,10,1,10,21,2026-12-11
+specialty,fellowship,Advanced Heart Failure and Transplant Cardiology,,63,23,14,1,3,12,3,6,21,2026-12-11
+specialty,fellowship,Pain Medicine,,113,22,8,0,4,4,2,11,21,2026-12-11
+specialty,fellowship,Family Medicine,,102,22,1,15,0,10,0,5,6,2026-12-11
+specialty,fellowship,Surgical Critical Care,,147,21,12,2,2,9,2,3,17,2026-12-11
+specialty,fellowship,Thoracic Surgery,,89,21,5,3,5,7,1,9,19,2026-12-11
+specialty,fellowship,Abdominal Radiology,,84,21,5,5,1,4,1,8,13,2026-12-11
+specialty,fellowship,Pediatric Critical Care Medicine,,81,21,13,1,4,6,3,5,19,2026-12-11
+specialty,fellowship,Pediatric Infectious Diseases,,60,21,8,0,5,4,4,10,19,2026-12-11
+specialty,fellowship,Emergency Medicine,,352,20,1,12,0,12,0,6,7,2026-12-11
+specialty,fellowship,Musculoskeletal Radiology,,79,20,4,6,1,5,1,8,14,2026-12-11
+specialty,residency,Vascular Surgery,,59,20,10,1,3,8,3,7,18,2026-12-11
+specialty,fellowship,Addiction Medicine,,87,19,7,2,0,9,0,7,14,2026-12-11
+specialty,fellowship,Allergy and Immunology,,79,18,12,1,4,4,4,3,15,2026-12-11
+specialty,fellowship,Forensic Psychiatry,,48,17,5,1,1,5,1,10,15,2026-12-11
+specialty,residency,Otolaryngology,,109,16,7,0,0,6,0,9,16,2026-12-11
+specialty,fellowship,Pediatric Gastroenterology,,76,16,9,2,1,9,1,2,11,2026-12-11
+specialty,fellowship,Consultation-Liaison Psychiatry,,55,16,10,1,4,5,4,4,14,2026-12-11
+specialty,fellowship,Pediatric Radiology,,49,16,7,1,3,3,3,7,14,2026-12-11
+specialty,residency,Thoracic Surgery,,45,16,4,0,1,3,1,11,16,2026-12-11
+specialty,fellowship,Transplant Nephrology,,42,16,7,3,1,5,1,4,11,2026-12-11
+specialty,residency,Plastic Surgery,,96,15,4,2,1,6,1,7,12,2026-12-11
+specialty,fellowship,Pediatric Nephrology,,45,15,6,0,3,1,3,8,14,2026-12-11
+specialty,fellowship,Pediatric Hospital Medicine,,70,14,8,0,1,7,1,3,11,2026-12-11
+specialty,residency,Radiation Oncology,,70,14,7,0,3,4,3,6,13,2026-12-11
+specialty,fellowship,Gynecologic Oncology,,67,14,7,0,2,3,2,6,14,2026-12-11
+specialty,fellowship,Otolaryngology,,107,13,2,4,0,3,0,5,10,2026-12-11
+specialty,fellowship,Addiction Psychiatry,,41,13,6,1,2,1,2,6,12,2026-12-11
+specialty,fellowship,Geriatric Psychiatry,,49,12,3,1,1,2,1,7,10,2026-12-11
+specialty,fellowship,Transplant Hepatology,,49,12,7,4,3,4,3,1,9,2026-12-11
+specialty,fellowship,Urology,,131,11,5,1,4,1,2,3,10,2026-12-11
+specialty,fellowship,Psychiatry,,57,11,0,2,1,4,0,5,6,2026-12-11
+specialty,fellowship,Clinical Informatics,,52,11,2,1,3,3,1,3,7,2026-12-11
+specialty,fellowship,Pediatric Pulmonology,,41,11,5,0,1,6,1,3,8,2026-12-11
+specialty,fellowship,Developmental-Behavioral Pediatrics,,35,11,8,0,1,4,1,3,11,2026-12-11
+specialty,residency,Nuclear Medicine,,19,11,3,1,2,3,1,6,10,2026-12-11
+specialty,fellowship,Plastic Surgery,,119,10,4,1,0,1,0,4,8,2026-12-11
+specialty,fellowship,Hand Surgery,,78,10,5,1,0,4,0,3,8,2026-12-11
+specialty,fellowship,Micrographic Surgery and Dermatologic Oncology,,59,10,5,0,1,4,1,4,9,2026-12-11
+specialty,fellowship,Dermatopathology,,55,10,5,0,0,4,0,5,10,2026-12-11
+specialty,fellowship,Neuromuscular Medicine,,50,10,5,0,0,4,0,5,10,2026-12-11
+specialty,fellowship,Reproductive Endocrinology and Infertility,,49,10,5,1,2,2,2,3,8,2026-12-11
+specialty,fellowship,Interventional Pulmonology,,38,10,5,2,1,5,1,2,7,2026-12-11
+specialty,fellowship,Pediatric Dermatology,,35,10,6,0,2,2,2,4,10,2026-12-11
+specialty,fellowship,Child Abuse Pediatrics,,25,10,5,0,0,1,0,5,10,2026-12-11
+specialty,fellowship,Pediatric Anesthesiology,,62,9,6,1,2,3,1,2,9,2026-12-11
+specialty,fellowship,Adult Reconstructive Orthopaedics,,56,9,6,0,3,1,3,2,8,2026-12-11
+specialty,fellowship,Neuroendovascular Intervention,,55,9,2,2,2,4,1,3,8,2026-12-11
+specialty,fellowship,Emergency Medical Services,,77,8,2,2,1,3,1,2,4,2026-12-11
+specialty,fellowship,Obstetrics and Gynecology,,76,8,4,2,1,1,1,2,6,2026-12-11
+specialty,fellowship,Orthopaedic Surgery of the Spine,,66,8,3,0,2,1,2,4,7,2026-12-11
+specialty,fellowship,Urogynecology and Reconstructive Pelvic Surgery,,63,8,4,1,3,1,3,2,7,2026-12-11
+specialty,fellowship,Blood Banking/Transfusion Medicine,,54,8,1,0,0,2,0,6,7,2026-12-11
+specialty,fellowship,Colon and Rectal Surgery,,51,8,3,0,2,2,2,3,6,2026-12-11
+specialty,fellowship,Pediatric Orthopaedics,,45,8,4,0,0,2,0,4,8,2026-12-11
+specialty,fellowship,Neuropathology,,40,8,4,0,0,3,0,3,7,2026-12-11
+specialty,fellowship,Pediatric Rheumatology,,38,8,4,0,2,2,2,4,8,2026-12-11
+specialty,fellowship,Adolescent Medicine,,31,8,5,0,1,3,1,2,7,2026-12-11
+specialty,fellowship,Orthopaedic Sports Medicine,,41,7,4,0,0,4,0,2,6,2026-12-11
+specialty,fellowship,Molecular Genetic Pathology,,40,7,3,0,0,2,0,4,7,2026-12-11
+specialty,residency,Medical Genetics and Genomics,,39,7,3,0,0,1,0,4,7,2026-12-11
+specialty,fellowship,Physical Medicine and Rehabilitation,,37,7,2,0,1,1,1,4,7,2026-12-11
+specialty,fellowship,Dermatology,,34,7,2,3,0,2,0,2,4,2026-12-11
+specialty,fellowship,Medical Genetics and Genomics,,33,7,0,0,0,2,0,5,5,2026-12-11
+specialty,fellowship,Regional Anesthesiology and Acute Pain Medicine,,33,7,4,0,1,1,1,2,6,2026-12-11
+specialty,fellowship,Medical Toxicology,,30,7,3,0,1,2,1,3,6,2026-12-11
+specialty,fellowship,Radiation Oncology,,27,7,3,1,0,1,0,3,6,2026-12-11
+specialty,fellowship,Nuclear Medicine,,21,7,3,1,1,3,0,1,6,2026-12-11
+specialty,fellowship,Pediatric Surgery,,63,6,5,0,2,2,2,1,6,2026-12-11
+specialty,fellowship,Pediatric Pathology,,28,6,1,0,0,1,0,4,5,2026-12-11
+specialty,fellowship,Adult Congenital Heart Disease,,26,6,3,0,1,1,1,3,6,2026-12-11
+specialty,fellowship,Interventional Radiology,,24,6,2,1,0,3,0,2,5,2026-12-11
+specialty,fellowship,Medical Microbiology,,23,6,1,1,1,2,0,3,5,2026-12-11
+specialty,fellowship,Nuclear Radiology,,17,6,3,0,0,1,0,3,6,2026-12-11
+specialty,fellowship,Medical Oncology,,13,6,4,0,1,3,1,1,6,2026-12-11
+specialty,fellowship,Orthopaedic Surgery,,45,5,2,1,0,2,0,2,4,2026-12-11
+specialty,fellowship,Adult Cardiothoracic Anesthesiology,,42,5,4,0,0,3,0,1,5,2026-12-11
+specialty,fellowship,Obstetric Anesthesiology,,35,5,0,0,0,0,0,5,5,2026-12-11
+specialty,fellowship,Orthopaedic Trauma,,35,5,3,0,1,2,1,2,5,2026-12-11
+specialty,fellowship,Complex Family Planning,,32,5,3,1,2,2,2,0,3,2026-12-11
+specialty,fellowship,Child Neurology,,24,5,1,1,0,0,0,3,4,2026-12-11
+specialty,fellowship,Pediatric Rehabilitation Medicine,,22,5,2,0,0,1,0,2,4,2026-12-11
+specialty,fellowship,Medical Biochemical Genetics,,21,4,0,1,1,0,0,3,4,2026-12-11
+specialty,fellowship,Musculoskeletal Oncology,,15,4,2,0,0,1,0,2,4,2026-12-11
+specialty,residency,Internal Medicine/Psychiatry,,9,4,4,0,0,2,0,0,4,2026-12-11
+specialty,fellowship,Forensic Pathology,,29,3,2,0,1,2,1,0,2,2026-12-11
+specialty,fellowship,Foot and Ankle Orthopaedics,,28,3,1,0,0,1,0,2,3,2026-12-11
+specialty,residency,Child and Adolescent Psychiatry,,12,3,2,0,0,2,0,0,2,2026-12-11
+specialty,residency,Colon and Rectal Surgery,,7,3,0,0,0,0,0,3,3,2026-12-11
+specialty,residency,Public Health and General Preventive Medicine,,26,2,1,1,0,2,0,0,2,2026-12-11
+specialty,fellowship,Brain Injury Medicine,,20,2,1,0,1,0,1,1,2,2026-12-11
+specialty,fellowship,Ophthalmic Plastic and Reconstructive Surgery,,20,2,2,0,0,0,0,0,2,2026-12-11
+specialty,fellowship,Congenital Cardiac Surgery,,15,2,1,0,0,0,0,1,2,2026-12-11
+specialty,fellowship,Pediatric Transplant Hepatology,,14,2,1,0,0,1,0,0,1,2026-12-11
+specialty,fellowship,Selective Pathology,,9,2,1,0,0,1,0,1,2,2026-12-11
+specialty,fellowship,Undersea and Hyperbaric Medicine,,8,2,0,1,0,1,0,1,1,2026-12-11
+specialty,residency,Emergency Medicine/Internal Medicine,,4,2,1,1,0,2,0,0,1,2026-12-11
+specialty,residency,Family Medicine/Psychiatry,,4,2,1,1,0,2,0,0,1,2026-12-11
+specialty,fellowship,Pediatric Otolaryngology,,31,1,1,0,0,0,0,0,1,2026-12-11
+specialty,fellowship,Neurotology,,30,1,0,1,0,1,0,0,0,2026-12-11
+specialty,fellowship,Pediatric Urology,,28,1,1,0,1,0,1,0,1,2026-12-11
+specialty,fellowship,Spinal Cord Injury Medicine,,19,1,1,0,0,0,0,0,1,2026-12-11
+specialty,residency,Occupational and Environmental Medicine,,14,1,0,0,0,0,0,1,1,2026-12-11
+specialty,fellowship,Pediatric Cardiac Anesthesiology,,9,1,0,0,1,0,0,0,1,2026-12-11
+specialty,residency,Neurodevelopmental Disabilities,,6,1,1,0,0,1,0,0,1,2026-12-11
+specialty,fellowship,Vascular and Interventional Radiology,,3,1,1,0,1,0,1,0,1,2026-12-11
+specialty,residency,Vascular and Interventional Radiology,,2,1,0,0,0,0,0,1,1,2026-12-11
+specialty,residency,Critical Care Medicine,,1,1,0,0,0,1,0,0,1,2026-12-11
+specialty,fellowship,Family Medicine/Internal Medicine,,1,1,0,1,0,0,0,0,0,2026-12-11
+specialty,fellowship,Internal Medicine/Psychiatry,,1,1,1,0,1,0,1,0,1,2026-12-11
+specialty,residency,Pediatric Rehabilitation Medicine,,1,1,0,0,0,0,0,1,1,2026-12-11
+specialty,residency,Surgical Critical Care,,1,1,0,0,0,0,0,1,1,2026-12-11
+specialty,residency,Osteopathic Neuromusculoskeletal Medicine,,14,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,Pulmonary Disease,,13,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Aerospace Medicine,,3,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,Chemical Pathology,,3,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,"Health Care Administration, Leadership, and Management",,3,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,Neurodevelopmental Disabilities,,3,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,Public Health and General Preventive Medicine,,3,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Emergency Medicine/Family Medicine,,2,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,Internal Medicine/Pediatrics,,2,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,Osteopathic Neuromusculoskeletal Medicine,,2,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Anesthesiology/Pediatrics,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Dermatology/Internal Medicine,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Emergency Medicine/Pediatrics,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Geriatric Medicine,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Hematology and Medical Oncology,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Neurology/Psychiatry,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,fellowship,Occupational and Environmental Medicine,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Pediatric Anesthesiology,,1,0,0,0,0,0,0,0,0,2026-12-11
+specialty,residency,Pediatric Surgery,,1,0,0,0,0,0,0,0,0,2026-12-11
+state,,,NY,1668,598,380,23,217,195,208,129,535,2026-12-11
+state,,,CA,1485,395,146,81,24,152,19,126,316,2026-12-11
+state,,,TX,1116,354,189,20,2,199,1,86,300,2026-12-11
+state,,,OH,840,237,89,25,34,66,26,106,215,2026-12-11
+state,,,FL,913,233,90,37,31,76,21,82,202,2026-12-11
+state,,,IL,659,219,110,26,25,91,24,60,183,2026-12-11
+state,,,PA,940,201,101,17,40,50,33,65,179,2026-12-11
+state,,,MA,665,160,88,19,40,6,36,52,145,2026-12-11
+state,,,MI,651,154,83,23,12,74,9,41,135,2026-12-11
+state,,,MO,396,135,90,12,16,31,13,25,120,2026-12-11
+state,,,NC,410,108,39,23,2,53,1,34,84,2026-12-11
+state,,,NJ,321,102,66,10,5,41,5,20,92,2026-12-11
+state,,,AZ,308,97,39,19,4,45,3,29,71,2026-12-11
+state,,,VA,334,95,70,2,2,29,2,21,91,2026-12-11
+state,,,MN,316,87,27,9,10,37,7,26,60,2026-12-11
+state,,,TN,278,87,44,6,6,48,4,26,79,2026-12-11
+state,,,CT,267,79,46,6,6,44,6,17,65,2026-12-11
+state,,,MD,397,77,40,9,6,28,3,22,66,2026-12-11
+state,,,WA,250,76,19,31,14,31,3,15,55,2026-12-11
+state,,,GA,325,73,39,5,12,21,12,24,65,2026-12-11
+state,,,WI,270,66,17,18,5,17,2,24,48,2026-12-11
+state,,,AL,217,55,44,7,7,33,7,3,47,2026-12-11
+state,,,OR,148,53,3,5,4,14,1,34,44,2026-12-11
+state,,,WV,118,52,35,0,0,42,0,7,47,2026-12-11
+state,,,LA,171,49,33,2,0,20,0,10,46,2026-12-11
+state,,,KY,152,49,14,3,1,21,0,23,46,2026-12-11
+state,,,UT,151,48,8,10,0,11,0,30,42,2026-12-11
+state,,,AR,87,42,24,12,8,22,8,6,32,2026-12-11
+state,,,CO,184,40,7,6,4,7,3,23,31,2026-12-11
+state,,,NE,112,38,20,2,11,11,11,11,34,2026-12-11
+state,,,KS,106,36,26,1,6,9,6,7,35,2026-12-11
+state,,,VT,44,36,1,0,1,4,0,31,35,2026-12-11
+state,,,DC,174,34,29,0,2,22,1,3,33,2026-12-11
+state,,,SC,146,32,14,7,3,12,3,11,25,2026-12-11
+state,,,MS,75,31,19,0,0,13,0,11,30,2026-12-11
+state,,,NH,66,28,6,0,2,0,2,22,28,2026-12-11
+state,,,IN,156,25,12,4,0,17,0,7,19,2026-12-11
+state,,,OK,79,25,14,2,2,7,2,9,24,2026-12-11
+state,,,NM,71,18,5,0,0,7,0,9,16,2026-12-11
+state,,,NV,46,16,2,7,0,7,0,7,9,2026-12-11
+state,,,DE,62,14,5,0,0,4,0,9,14,2026-12-11
+state,,,RI,90,11,6,3,3,4,2,1,8,2026-12-11
+state,,,ID,22,11,1,9,0,8,0,1,5,2026-12-11
+state,,,SD,18,11,6,1,6,1,6,4,10,2026-12-11
+state,,,IA,163,10,5,1,1,3,1,4,9,2026-12-11
+state,,,HI,36,10,7,0,0,6,0,3,10,2026-12-11
+state,,,ND,20,10,7,0,3,1,1,1,10,2026-12-11
+state,,,ME,45,5,3,0,0,1,0,2,5,2026-12-11
+state,,,WY,3,2,2,0,0,1,0,0,2,2026-12-11
+state,,,AK,1,1,0,1,0,1,0,0,0,2026-12-11
+state,,,PR,2,0,0,0,0,0,0,0,0,2026-12-11
